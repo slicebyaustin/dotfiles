@@ -3,4 +3,5 @@ set expandtab shiftwidth=2 tabstop=2
 set ignorecase smartcase
 syntax on
 nnoremap <space> :nohlsearch<cr>
-" i will not install 40 plugins. i will not.
+" i said i would not install plugins. i lied.
+" telescope, treesitter, and the one that shows git blame
